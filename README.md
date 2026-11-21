@@ -159,3 +159,9 @@ Jeder Eintrag trägt PDF-Dateiname und Seitennummer als Herkunft. Alle fünf SVG
 ## Vögel · Süßspeisen
 
 Aus der vom Nutzer fotografierten handschriftlichen Rezeptseite übertragen. Mehl und Zucker wurden anschließend vom Nutzer korrigiert beziehungsweise bestätigt: 500 g Mehl und 100 g Zucker. Hinzu kommen laut Vorlage 1 Packung Hefe und 2 Eier. Weitere Zutaten sind Salz, Vanillinzucker, etwas zerlassene Rama und etwas lauwarme Milch. Das Wort nach den Eiern wurde als „Arrak“ gelesen und als unsicher markiert. Der Klammerzusatz bei Zucker zum Wenden ist nicht eindeutig; keine Zuckersorte festgelegt. Die Vorlage beschreibt Verdoppeln des Teigvolumens, goldbraunes Ausbacken in heißem Fett wie Küchle und heißes Wenden in Zucker. Hefeart, fehlende Mengen, Formgebung, Zeit und Temperatur wurden nicht erfunden. Das Rezept ist als unvollständige Familiennotiz gekennzeichnet. Die eigene Illustration ist schematisch und behauptet keine überlieferte Gebäckform.
+
+## Pizzateig und Grüne Soße · Herzhaft
+
+Pizzateig ohne Gehenlassen aus dem fotografierten Chefkoch-Ausdruck: 6 Portionen, 500 g Mehl, 1 Päckchen Trockenhefe, 200 ml Milch, 80 g Butter oder Margarine, 1 Ei, ½ TL Zucker und 1 TL Salz. Ca. 15 Minuten Arbeitszeit und ca. 20 Minuten Backen auf höchster Stufe übernommen. Keine konkrete Temperatur, Heizart oder Belagmengen erfunden; kein ungeprüfter Quellenlink.
+
+Grüne Soße: Name vom Nutzer, handschriftlich überliefert sind nur 30 g Margarine, 35 g Mehl, 500 ml Fleischbrühe und 5 Minuten Kochen. Als unvollständige Grundnotiz gekennzeichnet; die Anrührfolge ist ausdrücklich redaktionell ergänzt. Kräuter, weitere Zutaten und Portionszahl fehlen. Beide Bilder sind eigene SVG-Illustrationen. Die Originalfotos mit privaten Familienbildern werden nicht veröffentlicht.

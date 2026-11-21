@@ -1,4 +1,4 @@
-/* Kapitelreihenfolge und Rezeptdaten. IDs dauerhaft beibehalten. */
+// Kapitel und Rezepte werden gemeinsam in der Buchvorlage dargestellt.
 window.CHAPTERS = [
   {
     "id": "plaetzchen",
@@ -26,6 +26,7 @@ window.CHAPTERS = [
     "description": "Süße Lieblingsgerichte aus der Pfanne und für zwischendurch."
   }
 ];
+
 window.RECIPES = [
   {
     "id": "kokosmakronen-sally",
@@ -1974,6 +1975,121 @@ window.RECIPES = [
     "source": {
       "label": "Handschriftliche Rezeptseite · Vögel",
       "note": "Vom Nutzer bereitgestelltes Foto. Ohne genannten Verfasser oder externen Link; unsichere Lesarten sind im Rezept gekennzeichnet."
+    }
+  },
+  {
+    "id": "pizzateig-ohne-gehenlassen",
+    "title": "Pizzateig\n(ohne Gehenlassen)",
+    "chapter": "herzhaft",
+    "category": "Herzhaft",
+    "description": "Ein schneller Hefeteig für das Backblech, der ohne Gehzeit direkt belegt und gebacken wird.",
+    "image": "assets/pizzateig.svg",
+    "imageAlt": "Eigene Illustration einer rechteckigen belegten Pizza auf einem Backblech",
+    "imageCaption": "Eigene Illustration · kein Originalfoto",
+    "servings": "6 Portionen",
+    "ingredientsNote": "Die Zutaten gelten nur für den Teig. Belag nach Wahl; im Ausdruck sind keine Mengen dafür angegeben.",
+    "ingredients": [
+      {
+        "amount": "500 g",
+        "name": "Mehl"
+      },
+      {
+        "amount": "1 Päckchen",
+        "name": "Trockenhefe"
+      },
+      {
+        "amount": "200 ml",
+        "name": "Milch, lauwarm"
+      },
+      {
+        "amount": "80 g",
+        "name": "Butter, ersatzweise Margarine"
+      },
+      {
+        "amount": "1",
+        "name": "Ei"
+      },
+      {
+        "amount": "½ TL",
+        "name": "Zucker"
+      },
+      {
+        "amount": "1 TL",
+        "name": "Salz"
+      }
+    ],
+    "meta": [
+      "Ca. 15 Min. Arbeitszeit",
+      "Keine Gehzeit",
+      "Ca. 20 Min. Backzeit",
+      "Höchste Ofenstufe laut Vorlage"
+    ],
+    "steps": [
+      {
+        "title": "Milch und Fett erwärmen",
+        "text": "Butter oder Margarine in der warmen Milch schmelzen lassen. Die Vorlage erwärmt beides zusammen in einem Gefäß in der Mikrowelle."
+      },
+      {
+        "title": "Teig verrühren",
+        "text": "Mehl in eine Schüssel geben und eine Mulde bilden. Trockenhefe in die Mulde geben, Salz und Zucker am Rand verteilen. Ei und Milch-Fett-Mischung hinzufügen. Mit den Knethaken zu einem weichen, nicht mehr klebrigen Teig verrühren. Bei Bedarf etwas Mehl oder Milch ergänzen."
+      },
+      {
+        "title": "Ausrollen und belegen",
+        "text": "Alles gut durchkneten und ohne Gehzeit auf einem gefetteten Backblech ausrollen. Nach Wunsch belegen."
+      },
+      {
+        "title": "Backen",
+        "text": "Im Backofen ca. 20 Minuten auf höchster Stufe backen, laut Vorlage bis der Käse auf der Pizza goldbraun ist. Eine konkrete Temperatur und Heizart sind im Ausdruck nicht angegeben."
+      }
+    ],
+    "tip": "Das Rezept enthält keine Gehzeit. Die Illustration zeigt einen möglichen Belag; dieser gehört nicht zur überlieferten Zutatenliste.",
+    "source": {
+      "label": "Chefkoch.de · Pizzateig (ohne Gehenlassen)",
+      "note": "Aus dem vom Nutzer fotografierten Rezeptausdruck übertragen. Kein verifizierter Original-Link vorhanden."
+    }
+  },
+  {
+    "id": "gruene-sosse",
+    "title": "Grüne Soße",
+    "chapter": "herzhaft",
+    "category": "Herzhaft",
+    "description": "Eine kurze handschriftliche Grundnotiz für eine Soße aus Margarine, Mehl und Fleischbrühe. Der Name „Grüne Soße“ stammt vom Nutzer.",
+    "image": "assets/gruene-sosse.svg",
+    "imageAlt": "Eigene schematische Illustration einer Schale heller Soße und eines Löffels",
+    "imageCaption": "Eigene Illustration · kein Originalfoto",
+    "servings": "1 Rezeptmenge",
+    "ingredientsNote": "Unvollständige Grundnotiz: Kräuter oder weitere Zutaten sind auf der Vorlage nicht angegeben.",
+    "ingredients": [
+      {
+        "amount": "30 g",
+        "name": "Margarine"
+      },
+      {
+        "amount": "35 g",
+        "name": "Mehl"
+      },
+      {
+        "amount": "500 ml",
+        "name": "Fleischbrühe"
+      }
+    ],
+    "meta": [
+      "5 Min. Kochzeit laut Notiz"
+    ],
+    "steps": [
+      {
+        "title": "Soßenbasis anrühren · ergänzt",
+        "text": "Redaktionelle Ergänzung zur knappen Notiz: Margarine in einem Topf schmelzen. Mehl einrühren, dann die Fleischbrühe nach und nach unter Rühren zugeben, sodass eine glatte Soße entsteht."
+      },
+      {
+        "title": "Kochen lassen",
+        "text": "Die Soße 5 Minuten kochen lassen. Dies ist die einzige Zubereitungsanweisung auf der handschriftlichen Vorlage."
+      }
+    ],
+    "tip": "Als „Grüne Soße“ auf Wunsch des Nutzers eingeordnet. Die Notiz überliefert nur die Basis; Kräutersorten, Mengen weiterer Zutaten und Portionszahl fehlen und wurden nicht ergänzt.",
+    "source": {
+      "label": "Handschriftliche Rezeptnotiz · Grüne Soße",
+      "note": "Aus dem vom Nutzer bereitgestellten Foto übertragen. Rezeptname vom Nutzer; Anrührfolge ausdrücklich redaktionell ergänzt."
     }
   }
 ];
