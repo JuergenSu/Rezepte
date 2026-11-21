@@ -2053,12 +2053,12 @@ window.RECIPES = [
     "title": "Grüne Soße",
     "chapter": "herzhaft",
     "category": "Herzhaft",
-    "description": "Eine kurze handschriftliche Grundnotiz für eine Soße aus Margarine, Mehl und Fleischbrühe. Der Name „Grüne Soße“ stammt vom Nutzer.",
+    "description": "Grüne Soße aus Margarine, Mehl und Fleischbrühe mit einer Packung Kräutern für grüne Soße.",
     "image": "assets/gruene-sosse.svg",
     "imageAlt": "Eigene schematische Illustration einer Schale heller Soße und eines Löffels",
     "imageCaption": "Eigene Illustration · kein Originalfoto",
     "servings": "1 Rezeptmenge",
-    "ingredientsNote": "Unvollständige Grundnotiz: Kräuter oder weitere Zutaten sind auf der Vorlage nicht angegeben.",
+    "ingredientsNote": "Die Kräuter wurden vom Nutzer als Ergänzung zur handschriftlichen Grundnotiz angegeben.",
     "ingredients": [
       {
         "amount": "30 g",
@@ -2071,6 +2071,10 @@ window.RECIPES = [
       {
         "amount": "500 ml",
         "name": "Fleischbrühe"
+      },
+      {
+        "amount": "1 Packung",
+        "name": "Kräuter für grüne Soße"
       }
     ],
     "meta": [
@@ -2086,10 +2090,10 @@ window.RECIPES = [
         "text": "Die Soße 5 Minuten kochen lassen. Dies ist die einzige Zubereitungsanweisung auf der handschriftlichen Vorlage."
       }
     ],
-    "tip": "Als „Grüne Soße“ auf Wunsch des Nutzers eingeordnet. Die Notiz überliefert nur die Basis; Kräutersorten, Mengen weiterer Zutaten und Portionszahl fehlen und wurden nicht ergänzt.",
+    "tip": "Die Kräuterangabe „1 Packung Kräuter für grüne Soße“ wurde vom Nutzer ergänzt. Packungsgewicht und Portionszahl sind nicht angegeben.",
     "source": {
       "label": "Handschriftliche Rezeptnotiz · Grüne Soße",
-      "note": "Aus dem vom Nutzer bereitgestellten Foto übertragen. Rezeptname vom Nutzer; Anrührfolge ausdrücklich redaktionell ergänzt."
+      "note": "Aus dem vom Nutzer bereitgestellten Foto übertragen. Rezeptname und 1 Packung Kräuter für grüne Soße vom Nutzer ergänzt; Anrührfolge ausdrücklich redaktionell ergänzt."
     }
   }
 ];
