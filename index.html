@@ -15,12 +15,14 @@
   <link rel="stylesheet" href="styles.css">
   <script src="recipes.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="shopping.js" defer></script>
   <script src="pwa.js" defer></script>
 </head>
 <body>
   <header class="masthead">
     <a class="brand" href="#" aria-label="Zum Inhaltsverzeichnis"><span class="brand-mark" aria-hidden="true">❧</span><span>Unser Kochbuch<small>Gutes Essen. Gute Erinnerungen.</small></span></a>
     <button id="open-index" class="index-button" aria-haspopup="dialog"><span aria-hidden="true">☷</span> Rezepte entdecken <span id="recipe-count" class="count"></span></button>
+    <button id="open-shopping" class="page-button" aria-haspopup="dialog">Einkaufsliste <span id="shopping-count">0</span></button>
   </header>
   <nav id="mobile-sections" class="mobile-sections" aria-label="Abschnitte des Rezepts"><button data-section="recipe-title">Überblick</button><button data-section="ingredients-title">Zutaten</button><button data-section="instructions-title">Zubereitung</button></nav>
   <main>
@@ -51,6 +53,8 @@
         <figure><img id="recipe-image" src="assets/kitchen.svg" alt="" width="800" height="420"><figcaption id="image-caption"></figcaption></figure>
         <div class="ingredients-heading"><h2 id="ingredients-title" tabindex="-1">Zutaten</h2><span id="servings"></span></div>
         <p id="ingredients-note" class="small-note"></p>
+        <button id="add-shopping" class="page-button" hidden>Auf die Einkaufsliste</button>
+        <p id="shopping-feedback" class="small-note" role="status"></p>
         <ul id="ingredients" class="ingredients"></ul>
         <footer class="page-footer"><span>MIT LIEBE GESAMMELT</span><span id="left-number">01</span></footer>
       </section>
@@ -79,6 +83,15 @@
     <div class="filter-row"><button id="all-filter" aria-pressed="true">Alle Rezepte</button><button id="saved-filter" aria-pressed="false">Nur Lesezeichen</button></div>
     <p id="search-summary" class="small-note" role="status"></p><ul id="results" class="results"></ul>
     <p class="storage-note">Lesezeichen bleiben in diesem Browser auf diesem Gerät gespeichert.</p>
+  </dialog>
+  <dialog id="shopping-dialog" aria-labelledby="shopping-title">
+    <div class="dialog-heading"><div><span class="eyebrow">FÜR DEN NÄCHSTEN EINKAUF</span><h2 id="shopping-title">Einkaufsliste</h2></div><button id="close-shopping" class="close-button" aria-label="Einkaufsliste schließen">×</button></div>
+    <p id="shopping-empty">Deine Liste ist noch leer. Öffne ein Rezept und wähle „Auf die Einkaufsliste“.</p>
+    <h3>Ausgewählte Rezepte</h3><p class="small-note">Die Menge gilt jeweils für das ganze Rezept. Du kannst sie zum Beispiel verdoppeln.</p><ul id="shopping-recipes"></ul>
+    <h3>Das brauchst du</h3><p class="small-note">Gleiche Zutaten werden addiert; Gramm und Kilogramm sowie Milliliter und Liter werden umgerechnet. Andere Einheiten und ungenaue Mengen bleiben getrennt. Alle Zutatengruppen werden übernommen – prüfe bei Rezeptvarianten und optionalen Zutaten, was du brauchst.</p>
+    <ul id="shopping-items"></ul><button id="shopping-clear" class="page-button">Liste leeren</button>
+    <div id="shopping-confirm" hidden><p>Alle Rezepte und Häkchen aus der Einkaufsliste entfernen?</p><button id="shopping-confirm-yes" class="page-button">Ja, Liste leeren</button> <button id="shopping-confirm-no" class="page-button">Abbrechen</button></div>
+    <p id="shopping-storage" class="storage-note" role="status"></p>
   </dialog>
   <noscript><p>Bitte aktiviere JavaScript, um das Kochbuch zu öffnen und die Rezepte zu durchsuchen.</p></noscript>
 </body>

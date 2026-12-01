@@ -188,3 +188,11 @@ Abschließend knapp berichten, was geändert wurde, wo es liegt und was tatsäch
 - `relatedRecipeIds` ist eine optionale Liste vorhandener Rezept-IDs. Die gemeinsame Darstellung erzeugt daraus Links unter „Dazu gehört“. Fehlende Ziele und Selbstverweise werden ausgeblendet. IDs nicht umbenennen; Verweise bei Löschungen mitpflegen.
 - Bei Teigen, Füllungen und Beilagen aus mehreren Vorlagen nur tatsächlich bekannte Anleitungen übernehmen. Fehlende referenzierte Rezepte offen benennen, keine scheinbar vollständige Anleitung erfinden. Nur ausdrücklich angeforderte Varianten aufnehmen.
 - Neue Querverweise auf beiden Seiten sowie per Browserhistorie und offline testen; sie müssen auch im Druck als Rezeptnamen erscheinen.
+
+## 12. Einkaufsliste
+
+- Gemeinsame Funktion in `shopping.js`, erreichbar auf allen Seiten; Aufnahme am Rezept. Keine neue Rezept-HTML-Seite und kein Backend.
+- Lokaler Schlüssel `unser-kochbuch:shopping:v1`, unabhängig von Lesezeichen. Zutatenkopien, Rezept-IDs, Faktor und Häkchen speichern; ungültige Daten abfangen und Speicherfehler sichtbar anzeigen.
+- Gleiche Zutaten über gezielte Aliasliste zusammenführen. Nur eindeutige Zahlen und kompatible Einheiten addieren; kg/g und l/cl/ml umrechnen. Keine Dichten, Verpackungsgewichte oder Mengen aus Bereichen und Alternativen erfinden. Herkunft und Variantenhinweis erhalten.
+- Faktoren, Entfernen, bestätigtes Leeren und Abhaken unterstützen. Geänderte Mengen verlieren ihr Häkchen. Tastatur-Blättern darf in geöffneten Dialogen nicht reagieren.
+- Änderungen an Mengenlogik mit unterschiedlichen Einheiten, Bruchteilen, unbekannten Mengen, Rezeptgruppen und Faktoren prüfen. Speicherung/Neuladen, Offline-Modus, Handy/iPad und blockierten Speicher prüfen. Neue Skripte precachen und Cache-Version erhöhen.

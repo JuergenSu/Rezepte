@@ -242,7 +242,7 @@
   $('previous').addEventListener('click', () => go(current - 1));
   $('next').addEventListener('click', () => go(current + 1));
   document.addEventListener('keydown', event => {
-    if (dialog.open || $('install-dialog').open || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName) || event.target.isContentEditable) return;
+    if (document.querySelector('dialog[open]') || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName) || event.target.isContentEditable) return;
     if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
       event.preventDefault(); go(current + (event.key === 'ArrowLeft' ? -1 : 1));
     }
