@@ -98,7 +98,7 @@ window.RECIPES = [
     "id": "aperol-spritz-plaetzchen",
     "title": "Aperol-Spritz-Plätzchen",
     "category": "Plätzchen",
-    "description": "Orangen-Mürbeteig trifft auf Aperol-Ganache und orangefarbene Glasur. Übertragen aus deinen Screenshots des Beitrags von foodwerk.de.",
+    "description": "Orangen-Mürbeteig mit bitterer englischer Orangenmarmelade und orangefarbener Aperol-Glasur. Die Füllung wurde auf deinen Wunsch angepasst.",
     "image": "assets/aperol-plaetzchen.svg",
     "imageAlt": "Eigene Illustration gefüllter runder Plätzchen mit halbseitiger orangefarbener Glasur",
     "imageCaption": "Eigene Illustration nach der Gebäckform im Screenshot",
@@ -136,19 +136,9 @@ window.RECIPES = [
         "name": "Salz"
       },
       {
-        "group": "Aperol-Ganache",
-        "amount": "270 g",
-        "name": "Weiße Kuvertüre"
-      },
-      {
-        "group": "Aperol-Ganache",
-        "amount": "50 g",
-        "name": "Schlagsahne"
-      },
-      {
-        "group": "Aperol-Ganache",
-        "amount": "40 g",
-        "name": "Aperol"
+        "group": "Füllung",
+        "amount": "Nach Bedarf",
+        "name": "Bittere englische Orangenmarmelade"
       },
       {
         "group": "Aperol-Glasur & Dekoration",
@@ -174,8 +164,7 @@ window.RECIPES = [
     "meta": [
       "175 °C Ober-/Unterhitze",
       "8–12 Min. Backzeit",
-      "45 Min. Teigkühlung",
-      "ca. 1 Std. Ganachekühlung"
+      "45 Min. Teigkühlung"
     ],
     "steps": [
       {
@@ -191,20 +180,8 @@ window.RECIPES = [
         "text": "Die Kreise auf ein mit Backpapier belegtes Blech legen. Bei 175 °C Ober-/Unterhitze etwa 8–12 Minuten backen und danach vollständig auskühlen lassen."
       },
       {
-        "title": "Ganache anrühren",
-        "text": "Weiße Kuvertüre langsam über einem Wasserbad schmelzen. Die Schlagsahne in der Mikrowelle lauwarm erwärmen, zur Kuvertüre geben und gründlich verrühren."
-      },
-      {
-        "title": "Aperol zugeben & kühlen",
-        "text": "40 g Aperol unterrühren, bis die Ganache glatt ist. Etwa 1 Stunde im Kühlschrank fest werden lassen."
-      },
-      {
-        "title": "Ganache cremig rühren",
-        "text": "Die gekühlte Ganache nochmals rühren, bis sie cremig und spritzfähig ist. In einen Spritzbeutel füllen."
-      },
-      {
         "title": "Die Plätzchen füllen",
-        "text": "Ganache auf die Hälfte der Plätzchen spritzen. Jeweils ein zweites Plätzchen auflegen und behutsam zusammendrücken."
+        "text": "Bittere englische Orangenmarmelade auf die Hälfte der vollständig ausgekühlten Plätzchen streichen. Jeweils ein zweites Plätzchen auflegen und behutsam zusammendrücken."
       },
       {
         "title": "Glasur mischen",
@@ -215,10 +192,10 @@ window.RECIPES = [
         "text": "Die gefüllten Plätzchen jeweils zur Hälfte in die Aperol-Glasur tauchen. Mit Orangenschale dekorieren und die Glasur trocknen lassen. Hinweis: Der letzte Satz ist im Screenshot abgeschnitten; dieser Abschluss ist sinngemäß ergänzt."
       }
     ],
-    "tip": "Enthält Alkohol in der ungebackenen Füllung und Glasur. Die Kühlzeiten für Teig und Ganache sind getrennt angegeben; die Anleitung enthält keine feste Gesamtdauer.",
+    "tip": "Die Marmeladenfüllung ersetzt die ursprüngliche Aperol-Ganache. Eine genaue Marmeladenmenge ist nicht angegeben. Die ungebackene Aperol-Glasur enthält Alkohol.",
     "source": {
       "label": "foodwerk.de · Aperol Spritz Plätzchen (bereitgestellte Screenshots)",
-      "note": "Aus drei Screenshots übertragen. Ein direkter Beitragslink liegt nicht vor; der abgeschnittene Abschluss ist am letzten Schritt gekennzeichnet."
+      "note": "Aus drei Screenshots übertragen und vom Nutzer angepasst: bittere englische Orangenmarmelade statt Aperol-Ganache. Ein direkter Beitragslink liegt nicht vor; der abgeschnittene Abschluss ist am letzten Schritt gekennzeichnet."
     },
     "chapter": "plaetzchen"
   },
