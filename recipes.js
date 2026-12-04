@@ -2232,5 +2232,121 @@ window.RECIPES = [
       "label": "Backen macht glücklich · Kathrin Runge · Elisenlebkuchen",
       "url": "https://www.backenmachtgluecklich.de/rezepte/elisenlebkuchen.html"
     }
+  },
+  {
+    "chapter": "plaetzchen",
+    "category": "Plätzchen",
+    "imageCaption": "Eigene Illustration · kein Originalfoto",
+    "servings": "1 Rezeptmenge",
+    "id": "hafermakronen-familienrezept",
+    "title": "Hafermakronen",
+    "description": "Hafergebäck mit vier Zutaten aus der handschriftlichen Rezeptseite.",
+    "image": "assets/hafermakronen.svg",
+    "imageAlt": "Eigene Illustration goldbrauner Hafermakronen mit sichtbaren Haferflocken auf einem grünen Teller",
+    "ingredientsNote": "Mengen aus der Vorlage; Stückzahl und Haferflockensorte sind nicht angegeben.",
+    "ingredients": [
+      {
+        "amount": "250 g",
+        "name": "Haferflocken"
+      },
+      {
+        "amount": "125 g",
+        "name": "Zucker"
+      },
+      {
+        "amount": "125 g",
+        "name": "Butter"
+      },
+      {
+        "amount": "1",
+        "name": "Ei"
+      }
+    ],
+    "meta": [
+      "180 °C laut Vorlage",
+      "20 Min. Backzeit laut Vorlage",
+      "Heizart nicht angegeben"
+    ],
+    "steps": [
+      {
+        "title": "Masse vorbereiten · ergänzt",
+        "text": "Redaktionelle Ergänzung, da die Vorlage keine Rührfolge nennt: Weiche Butter mit Zucker verrühren, das Ei einarbeiten und die Haferflocken untermischen."
+      },
+      {
+        "title": "Portionieren · ergänzt",
+        "text": "Redaktionelle Ergänzung: Mit zwei Teelöffeln kleine Häufchen mit Abstand auf ein mit Backpapier belegtes Blech setzen und etwas flach drücken."
+      },
+      {
+        "title": "Backen",
+        "text": "Laut handschriftlicher Vorlage 20 Minuten bei 180 °C backen. Die Heizart ist nicht genannt. Ergänzter Praxishinweis: Die Bräunung gegen Ende beobachten und das Gebäck auf dem Blech zunächst fest werden lassen, dann auskühlen lassen."
+      }
+    ],
+    "tip": "Die Vorlage enthält Zutaten sowie Temperatur und Backzeit. Rührfolge und Formgebung sind als praktische Ergänzungen gekennzeichnet; sie sind nicht handschriftlich überliefert.",
+    "source": {
+      "label": "Handschriftliche Rezeptseite · Hafermakronen",
+      "note": "Aus dem vom Nutzer bereitgestellten Foto übertragen."
+    }
+  },
+  {
+    "chapter": "plaetzchen",
+    "category": "Plätzchen",
+    "imageCaption": "Eigene Illustration · kein Originalfoto",
+    "servings": "1 Rezeptmenge",
+    "id": "teeplaetzchen-familienrezept",
+    "title": "Teeplätzchen",
+    "description": "Butterplätzchen nach der handschriftlichen Familiennotiz. Backtemperatur und Backdauer sind recherchierte Richtwerte für vergleichbares Gebäck.",
+    "image": "assets/teeplaetzchen.svg",
+    "imageAlt": "Eigene Illustration heller runder Teeplätzchen neben einer Tasse auf einem grünen Teller",
+    "ingredientsNote": "Alle fünf Zutaten stammen aus dem Foto. Eine Stückzahl ist nicht angegeben.",
+    "ingredients": [
+      {
+        "amount": "500 g",
+        "name": "Mehl"
+      },
+      {
+        "amount": "250 g",
+        "name": "Butter"
+      },
+      {
+        "amount": "150 g",
+        "name": "Zucker"
+      },
+      {
+        "amount": "1",
+        "name": "Eigelb"
+      },
+      {
+        "amount": "1",
+        "name": "Ei"
+      }
+    ],
+    "meta": [
+      "180 °C Ober-/Unterhitze · recherchierter Richtwert",
+      "Ca. 10 Min. Backzeit · recherchierter Richtwert",
+      "Ca. 30 Min. Kühlen · ergänzt"
+    ],
+    "steps": [
+      {
+        "title": "Teig herstellen · ergänzt",
+        "text": "Redaktionelle Ergänzung zur Zutatenliste: Mehl, Butter in Stücken, Zucker, Eigelb und Ei kurz zu einem glatten Mürbeteig verkneten. Abgedeckt etwa 30 Minuten kühlen; diese Ruhezeit orientiert sich am Vergleichsrezept von REWE."
+      },
+      {
+        "title": "Ausrollen und formen · ergänzt",
+        "text": "Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Als ergänzte Formgebung den Teig zwischen zwei Lagen Backpapier etwa 5 mm dünn ausrollen, Plätzchen ausstechen und mit Abstand auf ein mit Backpapier belegtes Blech setzen."
+      },
+      {
+        "title": "Backen · recherchierter Richtwert",
+        "text": "Etwa 10 Minuten bei 180 °C Ober-/Unterhitze backen. Diese Angaben stammen aus vergleichbaren Teeplätzchen von REWE, nicht aus der Handschrift. Bei dünneren oder kleineren Plätzchen früher prüfen; die Ränder sollen leicht goldgelb werden. Backdauer an Dicke und Ofen anpassen."
+      },
+      {
+        "title": "Auskühlen · ergänzt",
+        "text": "Die Plätzchen kurz auf dem Blech ruhen lassen und anschließend auf einem Gitter vollständig auskühlen lassen."
+      }
+    ],
+    "tip": "Zutaten und Titel stammen aus dem Foto. Zubereitung und Kühlzeit sind redaktionell ergänzt. REWE-Teeplätzchen nennen bei 5 mm Teigdicke 180 °C Ober-/Unterhitze und ca. 10 Minuten; die Zutatenmengen weichen ab. Dies ist ein Vergleichswert, keine erprobte Backangabe für die Familiennotiz.",
+    "source": {
+      "label": "Handschriftliche Familiennotiz · Backrichtwert: REWE, Teeplätzchen",
+      "url": "https://www.rewe.de/rezepte/teeplaetzchen/"
+    }
   }
 ];
