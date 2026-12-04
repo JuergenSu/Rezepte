@@ -2072,5 +2072,68 @@ window.RECIPES = [
       "label": "Handschriftliche Rezeptnotiz · Grüne Soße",
       "note": "Aus dem vom Nutzer bereitgestellten Foto übertragen. Rezeptname und 1 Packung Kräuter für grüne Soße vom Nutzer ergänzt; Anrührfolge ausdrücklich redaktionell ergänzt."
     }
+  },
+  {
+    "id": "rumkugeln-einfachkochen",
+    "title": "Rumkugeln",
+    "chapter": "plaetzchen",
+    "category": "Plätzchen",
+    "description": "Schokoladige Kugeln mit Rum und Schokostreuseln – ohne Backen, nach Einfach Kochen.",
+    "image": "assets/rumkugeln.svg",
+    "imageAlt": "Eigene Illustration von schokoladenbraunen Rumkugeln mit Streuseln auf einem grünen Teller",
+    "imageCaption": "Eigene Illustration · kein Originalfoto",
+    "servings": "1 Rezeptmenge",
+    "ingredientsNote": "Die ausgelesene Quelle nennt keine verlässliche Stückzahl.",
+    "ingredients": [
+      {
+        "amount": "100 g",
+        "name": "Butter"
+      },
+      {
+        "amount": "100 g",
+        "name": "Puderzucker"
+      },
+      {
+        "amount": "200 g",
+        "name": "Zartbitterkuvertüre"
+      },
+      {
+        "amount": "100 g",
+        "name": "Vollmilchkuvertüre"
+      },
+      {
+        "amount": "4 EL",
+        "name": "Rum"
+      },
+      {
+        "amount": "200 g",
+        "name": "Schokostreusel (aus Milchschokolade)"
+      }
+    ],
+    "meta": [
+      "45 Min. Vorbereitung",
+      "2 Std. Kühlen",
+      "2 Std. 45 Min. Gesamtzeit",
+      "Ohne Backen"
+    ],
+    "steps": [
+      {
+        "title": "Schokoladenmasse herstellen",
+        "text": "Weiche Butter aufschlagen und gesiebten Puderzucker einrühren. Beide Kuvertüren klein hacken, im heißen Wasserbad schmelzen und mit der Buttermasse vermengen."
+      },
+      {
+        "title": "Rum einrühren und kühlen",
+        "text": "Rum unterrühren. Die Masse 1 Stunde im Kühlschrank fest werden lassen. Anschließend mit zwei Teelöffeln kleine Portionen abnehmen und auf einen Teller setzen."
+      },
+      {
+        "title": "Kugeln formen",
+        "text": "Die Portionen zu Kugeln rollen, in Schokostreuseln wenden und nochmals 1 Stunde kühlen."
+      }
+    ],
+    "tip": "Die Butter weich verwenden. Die Rumkugeln enthalten ungebackenen Alkohol.",
+    "source": {
+      "label": "Einfach Kochen · Rumkugeln · Rezept von Franziska",
+      "url": "https://www.einfachkochen.de/rezepte/rumkugeln-einfach-schnell-selber-machen"
+    }
   }
 ];

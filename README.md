@@ -175,3 +175,7 @@ Am Rezept „Auf die Einkaufsliste“ wählen, oben „Einkaufsliste“ öffnen.
 Gespeichert werden Zutatenkopien der ausgewählten Rezepte, sodass bestehende Einkaufspläne bei späteren Rezeptänderungen stabil bleiben. Für aktualisierte Zutaten das Rezept entfernen und erneut aufnehmen. Ändert sich eine zusammengefasste Menge, wird ihr Häkchen zurückgesetzt. Offline verfügbar nach abgeschlossener App-Speicherung. Gemeinsames Buchlayout, Rezeptdruck und Lesezeichen bleiben erhalten.
 
 Die Änderung der Aperol-Plätzchen betrifft die Füllung; die Aperol-Glasur bleibt erhalten. Bereits gespeicherte Einkaufslisten enthalten Zutatenkopien: das Rezept dort entfernen und erneut aufnehmen, um die neue Marmeladenfüllung zu übernehmen.
+
+## Rumkugeln · Einfach Kochen
+
+Auf Nutzerwunsch erneut Rumkugeln aufgenommen, diesmal ausdrücklich nach [Einfach Kochen · Franziska](https://www.einfachkochen.de/rezepte/rumkugeln-einfach-schnell-selber-machen), Originalseite geprüft am 4. Dezember 2026. Sechs Zutaten, 45 Minuten Vorbereitung und zweimal eine Stunde Kühlung übernommen. Die ausgelesene Portionsanzeige „1 Stück“ ist für die Gesamtmenge nicht verlässlich; daher eine Rezeptmenge ohne geschätzte Stückzahl. Anleitung in eigenen Worten, eigene lokale SVG-Illustration. Enthält Rum, keine Backzeit.
