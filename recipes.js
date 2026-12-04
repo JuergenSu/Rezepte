@@ -2135,5 +2135,102 @@ window.RECIPES = [
       "label": "Einfach Kochen · Rumkugeln · Rezept von Franziska",
       "url": "https://www.einfachkochen.de/rezepte/rumkugeln-einfach-schnell-selber-machen"
     }
+  },
+  {
+    "id": "elisenlebkuchen-backenmachtgluecklich",
+    "title": "Elisenlebkuchen",
+    "chapter": "plaetzchen",
+    "category": "Plätzchen",
+    "description": "Nussige Lebkuchen ohne Mehl im Teig, mit Honig und Zitrusschalen, nach Backen macht glücklich.",
+    "image": "assets/elisenlebkuchen.svg",
+    "imageAlt": "Eigene Illustration runder schokolierter Lebkuchen auf einem grünen Teller",
+    "imageCaption": "Eigene Illustration · kein Originalfoto",
+    "servings": "Ca. 25 Stück (5 cm)",
+    "ingredientsNote": "Alternativ ca. 15 Stück auf 7-cm-Oblaten. Nüsse und Mandeln zusammen: 270 g.",
+    "ingredients": [
+      {
+        "group": "Teig",
+        "amount": "80 g",
+        "name": "Orangeat"
+      },
+      {
+        "group": "Teig",
+        "amount": "80 g",
+        "name": "Zitronat"
+      },
+      {
+        "group": "Teig",
+        "amount": "3",
+        "name": "Eier"
+      },
+      {
+        "group": "Teig",
+        "amount": "80 g",
+        "name": "Brauner Zucker oder Kokoszucker"
+      },
+      {
+        "group": "Teig",
+        "amount": "2 EL",
+        "name": "Honig, flüssig"
+      },
+      {
+        "group": "Teig",
+        "amount": "270 g",
+        "name": "Haselnüsse und/oder Mandeln, gemahlen"
+      },
+      {
+        "group": "Teig",
+        "amount": "1 TL",
+        "name": "Zimt"
+      },
+      {
+        "group": "Teig",
+        "amount": "½ TL",
+        "name": "Lebkuchengewürz"
+      },
+      {
+        "group": "Teig",
+        "amount": "¼ TL",
+        "name": "Abgeriebene Zitronenschale"
+      },
+      {
+        "group": "Unterlage",
+        "amount": "Ca. 25",
+        "name": "Oblaten (50 mm)"
+      },
+      {
+        "group": "Überzug nach Belieben",
+        "amount": "Ca. 200 g",
+        "name": "Kuvertüre"
+      }
+    ],
+    "meta": [
+      "20 Min. Vorbereitung",
+      "170 °C Ober-/Unterhitze",
+      "Ca. 18–20 Min. Backzeit"
+    ],
+    "steps": [
+      {
+        "title": "Vorbereiten",
+        "text": "Orangeat und Zitronat möglichst fein zerkleinern. Den Ofen auf 170 °C Ober-/Unterhitze vorheizen."
+      },
+      {
+        "title": "Masse verrühren",
+        "text": "Eier und Zucker schaumig schlagen. Honig, gemahlene Nüsse beziehungsweise Mandeln, Gewürze und Zitronenschale kurz einarbeiten, dann die gehackten Früchte unterheben. Nur bei sehr nasser Masse einen weiteren Esslöffel gemahlene Nüsse oder Mandeln zugeben."
+      },
+      {
+        "title": "Formen und backen",
+        "text": "Die Masse kuppelförmig auf die Oblaten verteilen: etwa 25 mit 5 cm oder 15 mit 7 cm Durchmesser. Dafür eine Lebkuchenglocke oder kleine Winkelpalette verwenden. Je nach Größe etwa 18–20 Minuten backen."
+      },
+      {
+        "title": "Überziehen",
+        "text": "Abkühlen lassen. Kuvertüre schmelzen und die Lebkuchen nach Wunsch damit bestreichen. Nach dem Festwerden in einer Blechdose aufbewahren."
+      }
+    ],
+    "tip": "Die Masse muss laut Quelle nicht ruhen. Als Alternative zum Schokoladenüberzug wird Zuckerguss genannt, jedoch ohne Mengenangaben.",
+    "source": {
+      "label": "Backen macht glücklich · Kathrin Runge · Elisenlebkuchen",
+      "url": "https://www.backenmachtgluecklich.de/rezepte/elisenlebkuchen.html"
+    }
   }
 ];

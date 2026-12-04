@@ -179,3 +179,7 @@ Die Änderung der Aperol-Plätzchen betrifft die Füllung; die Aperol-Glasur ble
 ## Rumkugeln · Einfach Kochen
 
 Auf Nutzerwunsch erneut Rumkugeln aufgenommen, diesmal ausdrücklich nach [Einfach Kochen · Franziska](https://www.einfachkochen.de/rezepte/rumkugeln-einfach-schnell-selber-machen), Originalseite geprüft am 4. Dezember 2026. Sechs Zutaten, 45 Minuten Vorbereitung und zweimal eine Stunde Kühlung übernommen. Die ausgelesene Portionsanzeige „1 Stück“ ist für die Gesamtmenge nicht verlässlich; daher eine Rezeptmenge ohne geschätzte Stückzahl. Anleitung in eigenen Worten, eigene lokale SVG-Illustration. Enthält Rum, keine Backzeit.
+
+## Elisenlebkuchen · Backen macht glücklich
+
+Nach [Kathrin Runge · Elisenlebkuchen](https://www.backenmachtgluecklich.de/rezepte/elisenlebkuchen.html), geprüft am 4. Dezember 2026. Ca. 25 Stück mit 5-cm-Oblaten oder 15 mit 7-cm-Oblaten; Oblaten aus der Anleitung in die Zutatenliste übernommen. 270 g gemahlene Haselnüsse und/oder Mandeln sind eine gemeinsame Menge. 170 °C Ober-/Unterhitze, 18–20 Minuten je nach Größe; kein erforderliches Ruhen. Ungefähre Kuvertüremenge und optionale Korrektur bei zu feuchtem Teig gekennzeichnet. Ohne Mehl im Teig, keine pauschale Glutenfrei-Angabe wegen der Oblaten. Eigene knappe Anleitung und SVG-Illustration, keine Originalbilder kopiert.
