@@ -2294,10 +2294,10 @@ window.RECIPES = [
     "servings": "1 Rezeptmenge",
     "id": "teeplaetzchen-familienrezept",
     "title": "Teeplätzchen",
-    "description": "Butterplätzchen nach der handschriftlichen Familiennotiz. Backtemperatur und Backdauer sind recherchierte Richtwerte für vergleichbares Gebäck.",
+    "description": "Mit Johannisbeergelee gefüllte und in Zucker gewendete Butterplätzchen nach der Familiennotiz. Backtemperatur und Backdauer sind recherchierte Richtwerte.",
     "image": "assets/teeplaetzchen.svg",
     "imageAlt": "Eigene Illustration heller runder Teeplätzchen neben einer Tasse auf einem grünen Teller",
-    "ingredientsNote": "Alle fünf Zutaten stammen aus dem Foto. Eine Stückzahl ist nicht angegeben.",
+    "ingredientsNote": "Die fünf Teigzutaten stammen aus dem Foto. Johannisbeergelee und Zucker zum Wenden wurden vom Nutzer ergänzt; Mengen nach Bedarf. Eine Stückzahl ist nicht angegeben.",
     "ingredients": [
       {
         "amount": "500 g",
@@ -2318,6 +2318,14 @@ window.RECIPES = [
       {
         "amount": "1",
         "name": "Ei"
+      },
+      {
+        "amount": "Nach Bedarf",
+        "name": "Johannisbeergelee"
+      },
+      {
+        "amount": "Zum Wenden",
+        "name": "Zucker"
       }
     ],
     "meta": [
@@ -2339,11 +2347,15 @@ window.RECIPES = [
         "text": "Etwa 10 Minuten bei 180 °C Ober-/Unterhitze backen. Diese Angaben stammen aus vergleichbaren Teeplätzchen von REWE, nicht aus der Handschrift. Bei dünneren oder kleineren Plätzchen früher prüfen; die Ränder sollen leicht goldgelb werden. Backdauer an Dicke und Ofen anpassen."
       },
       {
-        "title": "Auskühlen · ergänzt",
-        "text": "Die Plätzchen kurz auf dem Blech ruhen lassen und anschließend auf einem Gitter vollständig auskühlen lassen."
+        "title": "Noch heiß füllen und in Zucker wenden",
+        "text": "Direkt nach dem Backen die noch heißen Plätzchen mit Johannisbeergelee füllen und anschließend in Zucker wenden. Diese Ergänzung stammt vom Nutzer."
+      },
+      {
+        "title": "Auskühlen lassen",
+        "text": "Die gefüllten, in Zucker gewendeten Plätzchen anschließend vollständig auskühlen lassen."
       }
     ],
-    "tip": "Zutaten und Titel stammen aus dem Foto. Zubereitung und Kühlzeit sind redaktionell ergänzt. REWE-Teeplätzchen nennen bei 5 mm Teigdicke 180 °C Ober-/Unterhitze und ca. 10 Minuten; die Zutatenmengen weichen ab. Dies ist ein Vergleichswert, keine erprobte Backangabe für die Familiennotiz.",
+    "tip": "Teigzutaten und Titel stammen aus dem Foto; heißes Füllen mit Johannisbeergelee und Wenden in Zucker wurden vom Nutzer ergänzt. Kneten, Formen und Kühlzeit sind redaktionell ergänzt. Die Backangaben nach REWE sind Vergleichswerte für etwa 5 mm dicke Plätzchen, keine erprobten Angaben für die Familiennotiz.",
     "source": {
       "label": "Handschriftliche Familiennotiz · Backrichtwert: REWE, Teeplätzchen",
       "url": "https://www.rewe.de/rezepte/teeplaetzchen/"
