@@ -24,6 +24,11 @@ window.CHAPTERS = [
     "id": "suessspeisen",
     "title": "Süßspeisen",
     "description": "Süße Lieblingsgerichte aus der Pfanne und für zwischendurch."
+  },
+  {
+    "id": "getraenke",
+    "title": "Getränke",
+    "description": "Warme und kalte Lieblingsgetränke für gemütliche Momente."
   }
 ];
 
@@ -2359,6 +2364,78 @@ window.RECIPES = [
     "source": {
       "label": "Handschriftliche Familiennotiz · Backrichtwert: REWE, Teeplätzchen",
       "url": "https://www.rewe.de/rezepte/teeplaetzchen/"
+    }
+  },
+  {
+    "id": "omas-heisse-schokolade",
+    "title": "Omas heiße Schokolade",
+    "chapter": "getraenke",
+    "category": "Getränke",
+    "description": "Cremige heiße Schokolade mit Zartbitterschokolade, Milch und einer Sahnehaube. Nach Einfach Backen, mit deinem gewünschten Rezeptnamen.",
+    "image": "assets/omas-heisse-schokolade.svg",
+    "imageAlt": "Eigene Illustration einer Tasse heißer Schokolade mit Sahnehaube und Kakaopulver",
+    "imageCaption": "Eigene Illustration · kein Originalfoto",
+    "servings": "4 Gläser (à 250 ml)",
+    "ingredientsNote": "Zucker nach Belieben; Sahne und zusätzlicher Backkakao dienen der Dekoration.",
+    "ingredients": [
+      {
+        "group": "Heiße Schokolade",
+        "amount": "200 g",
+        "name": "Zartbitterschokolade"
+      },
+      {
+        "group": "Heiße Schokolade",
+        "amount": "750 ml",
+        "name": "Milch"
+      },
+      {
+        "group": "Heiße Schokolade",
+        "amount": "2 TL",
+        "name": "Backkakao"
+      },
+      {
+        "group": "Heiße Schokolade",
+        "amount": "1 Prise",
+        "name": "Salz"
+      },
+      {
+        "group": "Heiße Schokolade",
+        "amount": "1–2 EL",
+        "name": "Zucker"
+      },
+      {
+        "group": "Dekoration",
+        "amount": "200 g",
+        "name": "Sahne"
+      },
+      {
+        "group": "Dekoration",
+        "amount": "Etwas",
+        "name": "Backkakao"
+      }
+    ],
+    "meta": [
+      "10 Min. Zubereitung",
+      "4 Gläser"
+    ],
+    "steps": [
+      {
+        "title": "Schokolade schmelzen",
+        "text": "Zartbitterschokolade grob zerkleinern. Die Milch in einem Topf aufkochen, die Schokolade hinzufügen und die Hitze reduzieren. Unter Rühren vollständig schmelzen lassen."
+      },
+      {
+        "title": "Abschmecken",
+        "text": "Backkakao und Salz einrühren. Nach Belieben mit 1–2 EL Zucker süßen und die heiße Schokolade auf vier Gläser mit je 250 ml Fassungsvermögen verteilen."
+      },
+      {
+        "title": "Mit Sahne servieren",
+        "text": "Sahne steif schlagen und mit einem Löffel oder Spritzbeutel auf die heiße Schokolade geben. Etwas Backkakao darübersieben und sofort servieren."
+      }
+    ],
+    "tip": "Der Name „Omas heiße Schokolade“ wurde auf deinen Wunsch gewählt. Die Zutaten und die Zubereitung basieren auf dem verlinkten Rezept von Einfach Backen.",
+    "source": {
+      "label": "Einfach Backen · Anna-Lena Zwar · Heiße Schokolade",
+      "url": "https://www.einfachbacken.de/rezepte/heisse-schokolade-leckeres-10-minuten-rezept"
     }
   }
 ];
