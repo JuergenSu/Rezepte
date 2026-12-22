@@ -2437,5 +2437,86 @@ window.RECIPES = [
       "label": "Einfach Backen · Anna-Lena Zwar · Heiße Schokolade",
       "url": "https://www.einfachbacken.de/rezepte/heisse-schokolade-leckeres-10-minuten-rezept"
     }
+  },
+  {
+    "id": "weisser-gloegg-billa",
+    "title": "Weißer Glögg",
+    "chapter": "getraenke",
+    "category": "Getränke",
+    "description": "Würziger weißer Glühwein mit Rumrosinen, Mandeln und Orange nach BILLA frisch gekocht.",
+    "image": "assets/weisser-gloegg.svg",
+    "imageAlt": "Eigene Illustration von zwei Tassen hellem Glögg mit Orangenscheiben und Zimt",
+    "imageCaption": "Eigene Illustration · kein Originalfoto",
+    "servings": "4 Portionen",
+    "ingredientsNote": "Für eine alkoholfreie Variante nennt die Quelle alkoholfreien dunklen Rum und alkoholfreien Weißwein als Ersatz.",
+    "ingredients": [
+      {
+        "amount": "2 EL",
+        "name": "Rosinen"
+      },
+      {
+        "amount": "100 ml",
+        "name": "Dunkler Rum"
+      },
+      {
+        "amount": "2 EL",
+        "name": "Mandeln"
+      },
+      {
+        "amount": "600 ml",
+        "name": "Weißwein (Pinot Grigio)"
+      },
+      {
+        "amount": "1 EL",
+        "name": "Blütenhonig"
+      },
+      {
+        "amount": "1",
+        "name": "Zimtstange"
+      },
+      {
+        "amount": "2 Scheiben",
+        "name": "Ingwer"
+      },
+      {
+        "amount": "2",
+        "name": "Sternanis"
+      },
+      {
+        "amount": "2 Scheiben",
+        "name": "Bio-Orange"
+      }
+    ],
+    "meta": [
+      "20 Min. Zubereitung",
+      "Zusätzlich über Nacht einlegen"
+    ],
+    "steps": [
+      {
+        "title": "Rosinen am Vorabend einlegen",
+        "text": "Die Rosinen mit Rum übergießen und zugedeckt über Nacht durchziehen lassen."
+      },
+      {
+        "title": "Mandeln vorbereiten",
+        "text": "Mandeln mit kochendem Wasser bedecken und 3–4 Minuten stehen lassen. Kalt abspülen, die Haut abreiben und die geschälten Mandeln grob zerkleinern."
+      },
+      {
+        "title": "Rum auffangen",
+        "text": "Die eingelegten Rosinen abgießen und den Rum für das Getränk aufbewahren."
+      },
+      {
+        "title": "Glögg erhitzen",
+        "text": "Weißwein, Honig, Zimtstange, Ingwer und Sternanis zugedeckt bis knapp unter den Siedepunkt erhitzen. Eine Orangenscheibe und den aufgefangenen Rum zugeben, 3 Minuten ziehen lassen und durch ein Sieb in eine Kanne gießen."
+      },
+      {
+        "title": "Servieren",
+        "text": "Rosinen und Mandeln auf vier Tassen verteilen. Die zweite Orangenscheibe vierteln und je ein Stück dazugeben. Mit dem heißen Glögg auffüllen."
+      }
+    ],
+    "tip": "Die auf der Originalseite genannten 20 Minuten schließen das Einlegen über Nacht nicht ein. Wein und Rum lassen sich laut Quelle durch alkoholfreie Varianten ersetzen.",
+    "source": {
+      "label": "BILLA frisch gekocht · Weißer Glögg",
+      "url": "https://www.billa.at/frischgekocht/rezept/weisser-gloegg-BI-31816"
+    }
   }
 ];
